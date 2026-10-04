@@ -1,4 +1,4 @@
-# ⚡ L2 Market Surveillance & Microstructure Analytics Engine
+#  L2 Market Surveillance & Microstructure Analytics Engine
 
 > A high-performance, real-time Level 2 (L2) crypto market surveillance and machine learning-based anomaly detection platform built for BTC/USDT. 
 
@@ -9,14 +9,14 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 Modern high-frequency trading (HFT) and institutional risk desks require real-time visibility into order book microstructures to detect liquidity walls, spoofing, and imminent mid-price directional shifts. 
 
 This project implements an **end-to-end institutional-grade market surveillance pipeline**—from live WebSocket ingestion of Binance L2 depth data to advanced feature engineering, gradient-boosted classification, and a glassmorphism-styled interactive Streamlit terminal featuring a **Bookmap-style depth liquidity heatmap**.
 
 ---
 
-## 🏛️ System Architecture & Workflow
+## System Architecture & Workflow
 
 ```text
  [Binance L2 WebSocket Feed] 
